@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borghi e Porti</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js"></script>
+<link rel="stylesheet" href="style.css"></head><body><main>
+<h1>Borghi e Porti</h1>
+<div id="lobby" class="box">
+<input id="name" placeholder="Il tuo nome" maxlength="12">
+<input id="code" placeholder="Codice stanza" maxlength="12"><br>
+<button id="create">Crea stanza</button><button id="join">Entra</button>
+<p id="msg">Uno crea la stanza, gli altri entrano con lo stesso codice.</p></div>
+<div id="game" class="hide"><div id="board"></div><div id="panel" class="box"></div></div>
+</main>
+<script src="regole.js"></script>
+<script src="rete.js"></script>
+<script src="grafica.js"></script>
+</body></html>
